@@ -1,0 +1,83 @@
+
+[
+  {
+    "id": 1,
+    "name": "JavaScript",
+    "creator": "Brendan Eich",
+    "yearReleased": 1995,
+    "typing": "Dynamic",
+    "latestVersion": "ES2025"
+  },
+  {
+    "id": 2,
+    "name": "Python",
+    "creator": "Guido van Rossum",
+    "yearReleased": 1991,
+    "typing": "Dynamic",
+    "latestVersion": "3.13"
+  },
+  {
+    "id": 3,
+    "name": "Java",
+    "creator": "James Gosling",
+    "yearReleased": 1995,
+    "typing": "Static",
+    "latestVersion": "24"
+  },
+  {
+    "id": 4,
+    "name": "C",
+    "creator": "Dennis Ritchie",
+    "yearReleased": 1972,
+    "typing": "Static",
+    "latestVersion": "C23"
+  },
+  {
+    "id": 5,
+    "name": "C++",
+    "creator": "Bjarne Stroustrup",
+    "yearReleased": 1985,
+    "typing": "Static",
+    "latestVersion": "C++23"
+  },
+  {
+    "id": 6,
+    "name": "C#",
+    "creator": "Microsoft",
+    "yearReleased": 2000,
+    "typing": "Static",
+    "latestVersion": "13"
+  },
+  {
+    "id": 7,
+    "name": "PHP",
+    "creator": "Rasmus Lerdorf",
+    "yearReleased": 1995,
+    "typing": "Dynamic",
+    "latestVersion": "8.4"
+  },
+  {
+    "id": 8,
+    "name": "Go",
+    "creator": "Google",
+    "yearReleased": 2009,
+    "typing": "Static",
+    "latestVersion": "1.24"
+  },
+  {
+    "id": 9,
+    "name": "Swift",
+    "creator": "Apple",
+    "yearReleased": 2014,
+    "typing": "Static",
+    "latestVersion": "6.0"
+  },
+  {
+    "id": 10,
+    "name": "Kotlin",
+    "creator": "JetBrains",
+    "yearReleased": 2011,
+    "typing": "Static",
+    "latestVersion": "2.2"
+  }
+]
